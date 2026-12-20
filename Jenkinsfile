@@ -8,7 +8,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/<username>/mlops-docker.git'
+                git branch: 'main', url: 'https://github.com/faizaank502-jpg/mlops-docker.git'
             }
         }
         stage('Build Image') {
